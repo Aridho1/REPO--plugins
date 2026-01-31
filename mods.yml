@@ -175,7 +175,7 @@
     major: 3
     minor: 2
     patch: 4
-  enabled: true
+  enabled: false
 - manifestVersion: 1
   name: Zehs-REPOLib
   authorName: Zehs
@@ -196,7 +196,7 @@
     major: 3
     minor: 0
     patch: 3
-  enabled: false
+  enabled: true
 - manifestVersion: 1
   name: Zehs-ExtractionPointConfirmButton
   authorName: Zehs
@@ -218,7 +218,7 @@
     major: 1
     minor: 2
     patch: 0
-  enabled: false
+  enabled: true
 - manifestVersion: 1
   name: AlbertusJ-REPO_MiniMap
   authorName: AlbertusJ
