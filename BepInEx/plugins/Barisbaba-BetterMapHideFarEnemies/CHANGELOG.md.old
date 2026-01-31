@@ -1,0 +1,8 @@
+## 1.0.2
+- Fixed performance issues due to high number of enemies.
+
+
+## 1.0.4
+- Added Bettermap Functionality to Mod
+- Added Explore All Rooms & Explore Valuables settings (Default disabled)
+- Added config file in order to change Visual and Gameplay settings from Menu or config file

@@ -1,0 +1,9 @@
+{
+    "name": "REPO_MiniMap",
+    "version_number": "1.0.0",
+    "website_url": "",
+    "description": "A real-time mini-map with zoom controls for REPO.",
+    "dependencies": [
+        "BepInEx-BepInExPack-5.4.2100"
+    ]
+}

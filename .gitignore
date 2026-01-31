@@ -1,0 +1,41 @@
+# Ignore semua
+# **/*
+
+# Buka folder BepInEx
+# !BepInEx/
+# !BepInEx/**/
+
+# Tapi ignore cache & log
+BepInEx/cache/**
+BepInEx/LogOutput.log
+
+# File lain yang ingin di-track
+!winhttp.dll
+!doorstop_config.ini
+!.doorstop_version
+!mods.yml
+
+# manual ignore
+_CommonRedist
+_state
+MonoBleedingEdge
+REPO
+REPO_Data
+Custom.dll
+dlllist.txt
+OnelineFix.ini
+OnelineFix.url
+OnelineFix64.dll
+Read_Me_Instructions.txt
+REPO.exe
+SteamOverlay64.dll
+STEAMRIP » Free Pre-installed Steam Games.url
+UnityCrashHandler64.exe
+UnityPlayer.dll
+winmm.dll
+
+BepInEx/cache
+BepInEx/config
+BepInEx/core
+BepInEx/patchers
+BepInEx/LogOutput.log
