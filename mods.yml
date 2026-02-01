@@ -38,7 +38,7 @@
     major: 1
     minor: 0
     patch: 3
-  enabled: false
+  enabled: true
 - manifestVersion: 1
   name: Tansinator-Map_Value_Tracker
   authorName: Tansinator
@@ -59,7 +59,7 @@
     major: 1
     minor: 3
     patch: 0
-  enabled: false
+  enabled: true
 - manifestVersion: 1
   name: Barisbaba-BetterMapHideFarEnemies
   authorName: Barisbaba
@@ -105,7 +105,7 @@
     major: 1
     minor: 7
     patch: 20
-  enabled: false
+  enabled: true
 - manifestVersion: 1
   name: clay-BetterMap
   authorName: clay
@@ -128,7 +128,7 @@
     major: 1
     minor: 0
     patch: 5
-  enabled: false
+  enabled: true
 - manifestVersion: 1
   name: HeroHanex-NoItemSpawnLimit
   authorName: HeroHanex
@@ -151,7 +151,7 @@
     major: 1
     minor: 0
     patch: 6
-  enabled: false
+  enabled: true
 - manifestVersion: 1
   name: Jettcodey-MoreShopItems_Updated
   authorName: Jettcodey
@@ -175,7 +175,7 @@
     major: 3
     minor: 2
     patch: 4
-  enabled: false
+  enabled: true
 - manifestVersion: 1
   name: Zehs-REPOLib
   authorName: Zehs
@@ -264,4 +264,4 @@
     major: 2
     minor: 2
     patch: 0
-  enabled: false
+  enabled: true
