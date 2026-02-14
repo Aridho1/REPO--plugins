@@ -1,9 +1,0 @@
-{
-  "name": "BetterMap",
-  "version_number": "1.0.5",
-  "website_url": "",
-  "description": "Displays enemy and teammate positions on the map and optionally explores all rooms at the start of the game.",
-  "dependencies": [
-    "BepInEx-BepInExPack-5.4.2100"
-  ]
-}

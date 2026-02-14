@@ -1,9 +1,0 @@
-{
-  "name": "BetterMapHideFarEnemies",
-  "version_number": "1.0.4",
-  "website_url": "",
-  "description": "Better Map functionality + Hides Enemy Positions from Map If no player in the same room.",
-  "dependencies": [
-    "BepInEx-BepInExPack-5.4.2100"
-  ]
-}
